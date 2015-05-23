@@ -4,4 +4,7 @@ I believe that the [First and Third website](http://www.firstandthird.org) is a 
 
 I have a list of [[issues|Issues]] that I have with the site. This is a very organic document. Likewise, I have a list of [[ideas|Ideas]] for fixing these issues.
 
+##Tools for the job
+
+Mainly, I will just be updating the HTML and CSS files to make the website more aesthetically pleasing. However, some content will likely require the use of scripts. I guess this will be catered for by jQuery or something.
 
